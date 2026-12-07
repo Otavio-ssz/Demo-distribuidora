@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Distribuidora Davi | Água, gás e bebidas em Ibicaraí - BA</title>
+<meta name="description" content="Peça água mineral, gás e bebidas com entrega rápida em Ibicaraí-BA. Distribuidora Davi, Av. São Vicente de Paula. Peça pelo WhatsApp.">
+<meta name="theme-color" content="#0b2a6f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --azul-escuro:#0b2a6f;
+    --azul:#1f5fd6;
+    --azul-claro:#5ac0f5;
+    --gelo:#eef6fd;
+    --branco:#ffffff;
+    --texto:#14213d;
+    --texto-suave:#52607a;
+    --verde:#1faa59;
+    --verde-escuro:#168a46;
+    --raio:18px;
+    --fonte:"Outfit",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--fonte);color:var(--texto);background:var(--branco);line-height:1.5;font-weight:500;-webkit-text-size-adjust:100%}
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  .container{width:100%;max-width:960px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:-.01em}
+  :focus-visible{outline:3px solid var(--azul-claro);outline-offset:3px}
+
+  /* Botão WhatsApp */
+  .btn-wa{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;font-size:1.1rem;padding:18px 22px;border-radius:999px;box-shadow:0 8px 20px rgba(31,170,89,.35);transition:transform .15s,background .15s;width:100%;text-align:center}
+  .btn-wa:hover{background:var(--verde-escuro)}
+  .btn-wa:active{transform:scale(.98)}
+  .btn-wa svg{width:26px;height:26px;flex:none;fill:currentColor}
+
+  /* Cabeçalho / Hero */
+  .hero{background:linear-gradient(170deg,var(--azul-escuro) 0%,var(--azul) 70%,var(--azul-claro) 140%);color:#fff;padding:20px 0 56px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.08)}
+  .hero::before{content:"";position:absolute;right:50px;bottom:110px;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.07)}
+  .marca{display:flex;align-items:center;gap:12px;margin-bottom:34px}
+  .logo{width:48px;height:48px;border-radius:14px;background:#fff;display:grid;place-items:center;font-weight:800;font-size:1.25rem;color:var(--azul);letter-spacing:-.04em}
+  .marca strong{font-size:1.15rem;font-weight:800}
+  .hero h1{font-size:clamp(2rem,8.5vw,3.2rem);margin-bottom:14px;max-width:14ch}
+  .hero p{font-size:1.1rem;color:#dbe9ff;max-width:34ch;margin-bottom:26px}
+  .hero .btn-wa{max-width:420px}
+  .hero small{display:block;margin-top:14px;color:#cfe0ff;font-size:.95rem}
+
+  section{padding:52px 0}
+  .titulo{font-size:clamp(1.6rem,6vw,2.1rem);margin-bottom:8px}
+  .sub{color:var(--texto-suave);margin-bottom:28px;max-width:46ch}
+
+  /* Diferenciais */
+  .diferenciais{background:var(--gelo)}
+  .grade{display:grid;gap:14px}
+  .dif{background:#fff;border-radius:var(--raio);padding:20px;display:flex;gap:16px;align-items:flex-start;box-shadow:0 2px 10px rgba(11,42,111,.07)}
+  .dif .icone{flex:none;width:52px;height:52px;border-radius:14px;background:var(--azul);display:grid;place-items:center}
+  .dif .icone svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .dif h3{font-size:1.15rem;margin-bottom:4px;color:var(--azul-escuro)}
+  .dif p{color:var(--texto-suave);font-size:.98rem}
+
+  /* Catálogo */
+  .produtos{display:grid;gap:16px}
+  .produto{border:2px solid var(--gelo);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column;background:#fff}
+  .produto .foto{background:linear-gradient(180deg,var(--gelo),#dcebfa);height:170px;display:grid;place-items:center}
+  .produto .foto svg{height:130px;width:auto}
+  .produto .info{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .produto h3{font-size:1.25rem;color:var(--azul-escuro)}
+  .produto p{color:var(--texto-suave);font-size:.98rem}
+  .produto .preco{font-weight:800;color:var(--azul);font-size:1.15rem;margin-top:2px}
+  .produto .btn-wa{margin-top:12px;padding:14px 18px;font-size:1rem;box-shadow:none}
+
+  /* Chamada final */
+  .cta-final{background:var(--azul-escuro);color:#fff;text-align:center}
+  .cta-final p{color:#cfe0ff;margin:8px auto 24px;max-width:36ch}
+  .cta-final .btn-wa{max-width:420px;margin:0 auto}
+
+  /* Rodapé */
+  footer{background:#071a47;color:#c5d4f2;padding:36px 0 110px;font-size:.98rem}
+  footer h3{color:#fff;font-size:1.2rem;margin-bottom:12px}
+  footer address{font-style:normal;margin-bottom:6px}
+  footer a{color:var(--azul-claro);font-weight:700}
+  footer .copy{margin-top:22px;font-size:.85rem;color:#8ea3cf}
+
+  /* Botão flutuante */
+  .flutuante{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:8px;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;padding:14px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+  .flutuante svg{width:28px;height:28px;fill:currentColor}
+  .flutuante:hover{background:var(--verde-escuro)}
+
+  /* Telas maiores */
+  @media(min-width:700px){
+    .grade{grid-template-columns:repeat(3,1fr)}
+    .dif{flex-direction:column}
+    .produtos{grid-template-columns:repeat(3,1fr)}
+    .hero{padding-bottom:80px}
+  }
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- Ícone do WhatsApp reutilizado -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.19 1.6 6.01L4 29l8.14-1.56a12.03 12.03 0 0 0 3.9.65C22.68 28.09 28 22.7 28 16.06 28 9.4 22.68 3 16.04 3Zm0 22.1c-1.2 0-2.38-.3-3.42-.87l-.5-.27-4.83.93.96-4.7-.3-.5a9.86 9.86 0 0 1-1.5-5.24c0-5.44 4.43-9.87 9.9-9.87 5.45 0 9.87 4.43 9.87 9.9 0 5.43-4.42 9.87-9.9 9.87l.02-.25Zm5.4-7.4c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></symbol>
+</svg>
+
+<!-- 1) CABEÇALHO -->
+<header class="hero">
+  <div class="container">
+    <div class="marca">
+      <div class="logo" aria-hidden="true">DV</div>
+      <strong>Distribuidora Davi</strong>
+    </div>
+    <h1>Água gelada e gás na sua porta.</h1>
+    <p>Entrega rápida em Ibicaraí. É só chamar no WhatsApp.</p>
+    <a class="btn-wa" data-wa="Olá! Quero pedir água agora. Pode me atender?" href="#" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#wa"/></svg>
+      Pedir Água Agora no WhatsApp
+    </a>
+    <small>Av. São Vicente de Paula, Ibicaraí - BA</small>
+  </div>
+</header>
+
+<main>
+<!-- 2) DIFERENCIAIS -->
+<section class="diferenciais" id="diferenciais">
+  <div class="container">
+    <h2 class="titulo">Por que pedir na Davi?</h2>
+    <p class="sub">Praticidade do pedido à entrega.</p>
+    <div class="grade">
+      <article class="dif">
+        <div class="icone"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+        <div><h3>Entrega rápida em Ibicaraí</h3><p>Seu pedido chega rápido, sem você precisar sair de casa.</p></div>
+      </article>
+      <article class="dif">
+        <div class="icone"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
+        <div><h3>Pagamento facilitado</h3><p>Pix, cartão de crédito, débito e aproximação.</p></div>
+      </article>
+      <article class="dif">
+        <div class="icone"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+        <div><h3>Localização privilegiada</h3><p>Estamos na Av. São Vicente de Paula, fácil de achar.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3) CATÁLOGO
+     PARA EDITAR: troque nome, descrição e preço de cada <article class="produto">.
+     Para adicionar um produto, copie um bloco inteiro e cole abaixo.
+     Para esconder o preço, apague a linha <p class="preco">. -->
+<section id="catalogo">
+  <div class="container">
+    <h2 class="titulo">O que você encontra aqui</h2>
+    <p class="sub">Toque no produto e peça direto pelo WhatsApp.</p>
+    <div class="produtos">
+
+      <article class="produto">
+        <div class="foto">
+          <svg viewBox="0 0 80 130" aria-hidden="true"><rect x="28" y="2" width="24" height="12" rx="4" fill="#0b2a6f"/><path d="M26 14h28l6 18c4 6 6 12 6 20v58a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10V52c0-8 2-14 6-20z" fill="#5ac0f5"/><path d="M14 70h52v30H14z" fill="#1f5fd6" opacity=".5"/><path d="M22 40c-3 8-3 70 0 78" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5" fill="none"/></svg>
+        </div>
+        <div class="info">
+          <h3>Galão de Água Mineral 20L</h3>
+          <p>Água fresquinha para a família toda.</p>
+          <p class="preco">R$ 0,00</p>
+          <a class="btn-wa" data-wa="Olá! Quero pedir um Galão de Água Mineral 20L." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir galão</a>
+        </div>
+      </article>
+
+      <article class="produto">
+        <div class="foto">
+          <svg viewBox="0 0 130 130" aria-hidden="true"><rect x="8" y="60" width="114" height="62" rx="8" fill="#1f5fd6"/><rect x="8" y="60" width="114" height="14" rx="6" fill="#0b2a6f"/><g fill="#5ac0f5"><rect x="22" y="22" width="20" height="42" rx="6"/><rect x="48" y="22" width="20" height="42" rx="6"/><rect x="74" y="22" width="20" height="42" rx="6"/></g><g fill="#0b2a6f"><rect x="26" y="14" width="12" height="9" rx="2"/><rect x="52" y="14" width="12" height="9" rx="2"/><rect x="78" y="14" width="12" height="9" rx="2"/></g><text x="65" y="105" font-size="22" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">ÁGUA</text></svg>
+        </div>
+        <div class="info">
+          <h3>Fardos de Água</h3>
+          <p>Garrafinhas e garrafas em fardo, prontas para o dia a dia.</p>
+          <p class="preco">R$ 0,00</p>
+          <a class="btn-wa" data-wa="Olá! Quero pedir Fardos de Água." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir fardo</a>
+        </div>
+      </article>
+
+      <article class="produto">
+        <div class="foto">
+          <svg viewBox="0 0 90 130" aria-hidden="true"><rect x="34" y="4" width="22" height="14" rx="4" fill="#0b2a6f"/><rect x="28" y="16" width="34" height="8" fill="#0b2a6f"/><rect x="10" y="24" width="70" height="92" rx="30" fill="#9aa8bd"/><rect x="10" y="62" width="70" height="8" fill="#7d8ba3"/><rect x="18" y="112" width="54" height="12" rx="3" fill="#0b2a6f"/><path d="M22 44c-2 10-2 40 0 52" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5" fill="none"/></svg>
+        </div>
+        <div class="info">
+          <h3>Gás e Bebidas</h3>
+          <p>Gás de cozinha, refrigerantes, sucos e muito mais.</p>
+          <p class="preco">Consulte valores</p>
+          <a class="btn-wa" data-wa="Olá! Quero pedir Gás e Bebidas. O que vocês têm hoje?" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir gás ou bebidas</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="container">
+    <h2 class="titulo">Acabou a água? Chama a Davi.</h2>
+    <p>Mande seu pedido agora e receba em casa, em Ibicaraí.</p>
+    <a class="btn-wa" data-wa="Olá! Quero fazer um pedido." href="#" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#wa"/></svg>Fazer meu pedido
+    </a>
+  </div>
+</section>
+</main>
+
+<!-- 4) RODAPÉ -->
+<footer>
+  <div class="container">
+    <h3>Distribuidora Davi</h3>
+    <address>Av. São Vicente de Paula<br>Ibicaraí - BA</address>
+    <p>WhatsApp: <a data-wa="Olá! Vim pelo site da Distribuidora Davi." href="#" target="_blank" rel="noopener">(73) 98197-0850</a></p>
+    <p>Pagamento: Pix, crédito, débito e aproximação.</p>
+    <p class="copy">© <span id="ano"></span> Distribuidora Davi. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- Botão flutuante -->
+<a class="flutuante" data-wa="Olá! Vim pelo site e quero fazer um pedido." href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg aria-hidden="true"><use href="#wa"/></svg>Pedir
+</a>
+
+<script>
+  /* CONFIGURAÇÃO: número com DDI + DDD, só dígitos */
+  var NUMERO = "5573981970850";
+  document.querySelectorAll("[data-wa]").forEach(function(el){
+    el.href = "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(el.getAttribute("data-wa"));
+  });
+  document.getElementById("ano").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
