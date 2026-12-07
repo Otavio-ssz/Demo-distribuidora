@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Distribuidora Davi | Água, gás e bebidas em Ibicaraí - BA</title>
-<meta name="description" content="Peça água mineral, gás e bebidas com entrega rápida em Ibicaraí-BA. Distribuidora Davi, Av. São Vicente de Paula. Peça pelo WhatsApp.">
+<meta name="description" content="Água, gás e bebidas com entrega grátis em até 30 minutos em Ibicaraí-BA. Distribuidora Davi, Av. São Vicente de Paula. Peça pelo WhatsApp.">
 <meta name="theme-color" content="#0b2a6f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,6 +54,19 @@
   .titulo{font-size:clamp(1.6rem,6vw,2.1rem);margin-bottom:8px}
   .sub{color:var(--texto-suave);margin-bottom:28px;max-width:46ch}
 
+  .acoes{display:grid;gap:12px;max-width:420px}
+  .btn-cat{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:var(--azul-escuro);text-decoration:none;font-weight:800;font-size:1.1rem;padding:18px 22px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.18);width:100%;text-align:center;transition:transform .15s}
+  .btn-cat:active{transform:scale(.98)}
+  .btn-cat svg{width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+  /* Preços em destaque */
+  .precos{padding-bottom:12px}
+  .lista-precos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .preco-card{background:var(--azul-escuro);color:#fff;border-radius:var(--raio);padding:18px 16px}
+  .preco-card span{display:block;color:#cfe0ff;font-size:.98rem}
+  .preco-card strong{display:block;font-size:2rem;font-weight:800;line-height:1.1;margin-top:6px}
+  .preco-card.gas{background:var(--azul)}
+
   /* Diferenciais */
   .diferenciais{background:var(--gelo)}
   .grade{display:grid;gap:14px}
@@ -94,6 +107,7 @@
   /* Telas maiores */
   @media(min-width:700px){
     .grade{grid-template-columns:repeat(3,1fr)}
+    .lista-precos{grid-template-columns:repeat(4,1fr)}
     .dif{flex-direction:column}
     .produtos{grid-template-columns:repeat(3,1fr)}
     .hero{padding-bottom:80px}
@@ -116,16 +130,30 @@
       <strong>Distribuidora Davi</strong>
     </div>
     <h1>Água gelada e gás na sua porta.</h1>
-    <p>Entrega rápida em Ibicaraí. É só chamar no WhatsApp.</p>
-    <a class="btn-wa" data-wa="Olá! Quero pedir água agora. Pode me atender?" href="#" target="_blank" rel="noopener">
-      <svg aria-hidden="true"><use href="#wa"/></svg>
-      Pedir Água Agora no WhatsApp
-    </a>
-    <small>Av. São Vicente de Paula, Ibicaraí - BA</small>
+    <p>Entrega grátis em até 30 minutos em Ibicaraí. Peça agora.</p>
+    <div class="acoes">
+      <a class="btn-cat" href="https://distribuidora-davi.h2ogestao.com.br/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Ver Catálogo e Pedir Online</a>
+      <a class="btn-wa" data-wa="Olá! Quero pedir água agora. Pode me atender?" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a>
+    </div>
+    <small>Aberto a partir das 08:00<br>Av. São Vicente de Paula, Ibicaraí - BA</small>
   </div>
 </header>
 
 <main>
+<!-- PREÇOS EM DESTAQUE: edite os valores abaixo -->
+<section class="precos" id="precos">
+  <div class="container">
+    <h2 class="titulo">Preços que cabem no bolso</h2>
+    <p class="sub">Entrega grátis em até 30 minutos.</p>
+    <div class="lista-precos">
+      <div class="preco-card"><span>Galão Água Vida</span><strong>R$ 10</strong></div>
+      <div class="preco-card"><span>Água Gabriela</span><strong>R$ 12</strong></div>
+      <div class="preco-card"><span>Águas do Porto</span><strong>R$ 14</strong></div>
+      <div class="preco-card gas"><span>Gás</span><strong>R$ 130</strong></div>
+    </div>
+  </div>
+</section>
+
 <!-- 2) DIFERENCIAIS -->
 <section class="diferenciais" id="diferenciais">
   <div class="container">
@@ -134,7 +162,7 @@
     <div class="grade">
       <article class="dif">
         <div class="icone"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
-        <div><h3>Entrega rápida em Ibicaraí</h3><p>Seu pedido chega rápido, sem você precisar sair de casa.</p></div>
+        <div><h3>Entrega grátis em até 30 minutos</h3><p>Você pede e recebe em casa, sem pagar frete.</p></div>
       </article>
       <article class="dif">
         <div class="icone"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
@@ -143,6 +171,14 @@
       <article class="dif">
         <div class="icone"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
         <div><h3>Localização privilegiada</h3><p>Estamos na Av. São Vicente de Paula, fácil de achar.</p></div>
+      </article>
+      <article class="dif">
+        <div class="icone"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div>
+        <div><h3>Cartão Fidelidade</h3><p>Peça o seu e tenha vantagens como cliente da Davi.</p></div>
+      </article>
+      <article class="dif">
+        <div class="icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><h3>Abrimos às 08:00</h3><p>Aberto a partir das 08:00 para atender você cedo.</p></div>
       </article>
     </div>
   </div>
@@ -155,7 +191,7 @@
 <section id="catalogo">
   <div class="container">
     <h2 class="titulo">O que você encontra aqui</h2>
-    <p class="sub">Toque no produto e peça direto pelo WhatsApp.</p>
+    <p class="sub">Peça pelo WhatsApp ou veja o catálogo completo online.</p>
     <div class="produtos">
 
       <article class="produto">
@@ -164,8 +200,8 @@
         </div>
         <div class="info">
           <h3>Galão de Água Mineral 20L</h3>
-          <p>Água fresquinha para a família toda.</p>
-          <p class="preco">R$ 0,00</p>
+          <p>Água fresquinha para a família toda. Marcas Água Vida, Gabriela e Águas do Porto.</p>
+          <p class="preco">A partir de R$ 10</p>
           <a class="btn-wa" data-wa="Olá! Quero pedir um Galão de Água Mineral 20L." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir galão</a>
         </div>
       </article>
@@ -177,7 +213,7 @@
         <div class="info">
           <h3>Fardos de Água</h3>
           <p>Garrafinhas e garrafas em fardo, prontas para o dia a dia.</p>
-          <p class="preco">R$ 0,00</p>
+          <p class="preco">Consulte valores</p>
           <a class="btn-wa" data-wa="Olá! Quero pedir Fardos de Água." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir fardo</a>
         </div>
       </article>
@@ -189,7 +225,7 @@
         <div class="info">
           <h3>Gás e Bebidas</h3>
           <p>Gás de cozinha, refrigerantes, sucos e muito mais.</p>
-          <p class="preco">Consulte valores</p>
+          <p class="preco">Gás por R$ 130</p>
           <a class="btn-wa" data-wa="Olá! Quero pedir Gás e Bebidas. O que vocês têm hoje?" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir gás ou bebidas</a>
         </div>
       </article>
@@ -201,10 +237,11 @@
 <section class="cta-final">
   <div class="container">
     <h2 class="titulo">Acabou a água? Chama a Davi.</h2>
-    <p>Mande seu pedido agora e receba em casa, em Ibicaraí.</p>
-    <a class="btn-wa" data-wa="Olá! Quero fazer um pedido." href="#" target="_blank" rel="noopener">
-      <svg aria-hidden="true"><use href="#wa"/></svg>Fazer meu pedido
-    </a>
+    <p>Entrega grátis em até 30 minutos. Peça agora.</p>
+    <div class="acoes" style="margin:0 auto">
+      <a class="btn-cat" href="https://distribuidora-davi.h2ogestao.com.br/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Ver Catálogo e Pedir Online</a>
+      <a class="btn-wa" data-wa="Olá! Quero fazer um pedido." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a>
+    </div>
   </div>
 </section>
 </main>
@@ -215,6 +252,8 @@
     <h3>Distribuidora Davi</h3>
     <address>Av. São Vicente de Paula<br>Ibicaraí - BA</address>
     <p>WhatsApp: <a data-wa="Olá! Vim pelo site da Distribuidora Davi." href="#" target="_blank" rel="noopener">(73) 98197-0850</a></p>
+    <p>Horário: a partir das 08:00.</p>
+    <p>Catálogo online: <a href="https://distribuidora-davi.h2ogestao.com.br/" target="_blank" rel="noopener">distribuidora-davi.h2ogestao.com.br</a></p>
     <p>Pagamento: Pix, crédito, débito e aproximação.</p>
     <p class="copy">© <span id="ano"></span> Distribuidora Davi. Todos os direitos reservados.</p>
   </div>
